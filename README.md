@@ -68,6 +68,7 @@ A real-time rendering engine built from scratch in C++ and OpenGL, developed inc
 * GLM
 * ImGUI
 
-## Requirements
-* Visual Studio 2022 or later
-* Windows
+## Usage
+* Open the `.sln` file in Visual Studio 2022 or later
+* Build and run the project
+* Parameters can be configured at runtime through the UI
