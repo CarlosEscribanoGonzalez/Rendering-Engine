@@ -8,7 +8,7 @@ A real-time rendering engine built from scratch in C++ and OpenGL, developed inc
 ## Features
 ### Architecture
 - Modular manager-based design: dedicated managers for materials, meshes, shaders, and VAOs, decoupling resource loading from rendering logic
-- VAO and shader program caching: the VAOManager returns an existing VAO for a given mesh/shader combination when available, and objects sharing a program or VAO reuse the same GPU resource instead of duplicating it, minimizing redundant OpenGL state changes (glUseProgram, glBindVertexArray) during the render loop
+- VAO and shader program caching: the ´VAOManager´ returns an existing VAO for a given mesh/shader combination when available, and objects sharing a program or VAO reuse the same GPU resource instead of duplicating it, minimizing redundant OpenGL state changes (`glUseProgram`, `glBindVertexArray`) during the render loop
 - Each renderable object can use an independent shader program when needed
 - Centralized input and game-loop management, decoupled from the entry point
 
@@ -23,14 +23,14 @@ A real-time rendering engine built from scratch in C++ and OpenGL, developed inc
 ### Scene Management
 - Hierarchical scene graphs: objects support parent-child relationships, with local transforms resolved recursively into world-space model matrices each frame
 - Multiple scenes definable and switchable at runtime
-- Multiple cameras per scene, including both first-person (movement with WASD and rotation with numpad arrows) and orbital (left click) camera controllers
+- Multiple cameras per scene, including both first-person (movement with **WASD** and rotation with numpad arrows) and orbital (left click) camera controllers
 - Aspect-ratio-preserving projection matrix that adapts to window resizing
 <p align = "center">
   <img width="799" height="439" alt="SceneManagement" src="https://github.com/user-attachments/assets/3de6c2f1-5a55-4803-916f-e4444cb4485f" />
 </p>
 
 ### Lighting & Materials
-- Full implementation of the Disney 2012 principled BRDF
+- Full implementation of the *Disney 2012* principled BRDF
 - Directional and spot lights, with physically based distance attenuation and a window function for spot cutoff
 - Distance fog, blending distant objects into the background
 - Bump mapping
