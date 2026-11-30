@@ -66,7 +66,7 @@ A real-time rendering engine built from scratch in C++ and OpenGL, developed inc
 * GLUT
 * GLEW
 * GLM
-* ImGUI
+* [ImGUI](https://github.com/ocornut/imgui)
 
 ## Usage
 * Open the `.sln` file in Visual Studio 2022 or later
