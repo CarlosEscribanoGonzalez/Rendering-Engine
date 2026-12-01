@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: January 01, 2026
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 A real-time rendering engine built from scratch in C++ and **OpenGL**, developed incrementally across a series of assignments and consolidated into a standalone engine as the final project.
